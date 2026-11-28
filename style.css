@@ -14,3 +14,12 @@ main {
   padding: 20px;
   text-align: center;
 }
+#temoignages {
+  margin-top: 30px;
+  padding: 15px;
+  background-color: white;
+  border-radius: 8px;
+}
+blockquote {
+  font-style: italic;
+}
